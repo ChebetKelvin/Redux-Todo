@@ -1,12 +1,12 @@
-import { Welcome } from "../welcome/welcome";
+import AddTask from "./components/AddTask";
+import ListTask from "./components/ListTask";
 
-export function meta() {
-  return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
-  ];
-}
-
-export default function Home() {
-  return <Welcome />;
+export default function App() {
+  return (
+    <main className="p-6 max-w-2xl mx-auto">
+      <h1 className="text-3xl font-bold mb-6">📝 To-Do App with Redux</h1>
+      <AddTask />
+      <ListTask />
+    </main>
+  );
 }
